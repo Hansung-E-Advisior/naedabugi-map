@@ -1,0 +1,14 @@
+{
+  "name": "naedabugi-map",
+  "image": "mcr.microsoft.com/devcontainers/universal:2",
+  "forwardPorts": [
+    8081
+  ],
+  "portsAttributes": {
+    "8081": {
+      "label": "내다부기 · 연결 지도 테스트",
+      "onAutoForward": "openBrowser"
+    }
+  },
+  "postStartCommand": "nohup python3 serve.py > /tmp/naedabugi-map.log 2>&1 < /dev/null &"
+}
